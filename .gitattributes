@@ -1,0 +1,2 @@
+random_forest_model.pkl filter=lfs diff=lfs merge=lfs -text
+tiketcom_bestprice.csv filter=lfs diff=lfs merge=lfs -text
