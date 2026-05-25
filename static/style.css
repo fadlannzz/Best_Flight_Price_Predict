@@ -1,0 +1,86 @@
+body {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f8f9fa 100%);
+  min-height: 100vh;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+.container {
+  padding-top: 5vh;
+  padding-bottom: 5vh;
+}
+
+.card {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  border-radius: 1.25rem;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  transition: box-shadow 0.3s;
+}
+.card:hover {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.card-header {
+  border-top-left-radius: 1.25rem;
+  border-top-right-radius: 1.25rem;
+  background: linear-gradient(90deg, #007bff 60%, #4f8cff 100%);
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.08);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-select,
+.form-control {
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  transition: border-color 0.2s;
+}
+.form-select:focus,
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #007bff 60%, #4f8cff 100%);
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition:
+    background 0.2s,
+    box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.08);
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #0056b3 60%, #357ae8 100%);
+  box-shadow: 0 4px 16px rgba(0, 123, 255, 0.12);
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+  }
+  .card {
+    border-radius: 0.75rem;
+  }
+  .card-header {
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+  }
+  .card-body {
+    padding: 1.25rem;
+  }
+}
+
+.alert-success,
+.alert-danger {
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
